@@ -35,8 +35,17 @@
 
   <section id="link" hidden>
     <p class="msg" id="linkMsg">Not connected to the INDA computer.</p>
+    <div id="cableBox" hidden><p>This phone is linked to the INDA computer by <b>USB cable</b>. It connects by itself. If it says not connected, check the cable and reload this page.</p></div>
     <div class="row"><button id="pair" class="primary">Connect to INDA computer</button><button id="unpair">Disconnect</button></div>
-    <details open><summary>How to connect</summary>
+    <details id="usbBox"><summary>Use a USB cable instead</summary>
+      <ol>
+        <li>On the phone: Settings &rarr; Developer options &rarr; turn on <b>USB debugging</b>.</li>
+        <li>Plug the phone into the INDA computer with a data cable and tap <b>Allow</b> on the phone.</li>
+        <li>On the computer, sign in to INDA. It shows <i>USB cable: phone connected</i>.</li>
+        <li>Open <a id="usbLink" href="http://localhost:5081/">http://localhost:5081</a> in Chrome on the phone and scan as usual.</li>
+      </ol>
+    </details>
+    <details id="btBox" open><summary>How to connect (Bluetooth)</summary>
       <ol>
         <li>On the INDA computer, sign in to INDA and keep Bluetooth turned on.</li>
         <li>On the phone, turn on Bluetooth and open this page in Chrome.</li>
